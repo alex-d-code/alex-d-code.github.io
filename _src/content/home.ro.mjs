@@ -1,7 +1,7 @@
 export default {
   title: 'Alex D Code — dezvoltator software: aplicații, pluginuri, AI',
   description: 'Dezvoltator software cu 19 ani de experiență: pluginuri IDE, funcții AI, aplicații mobile și web, backend, desktop și unelte CLI. Deschis la proiecte noi.',
-  lastmod: '2026-10-28',
+  lastmod: '2026-12-15',
 
   name: 'Alex',
   jobTitle: 'Dezvoltator software',
@@ -13,11 +13,11 @@ export default {
 
   short: [
     'Sunt dezvoltator software cu 19 ani de experiență. Între 2023 și 2026 am construit extensii IDE la Qodo, un asistent AI pentru code review, iar înainte de asta, pluginuri de securitate pentru IDE-urile JetBrains și Visual Studio la Snyk. Pluginurile la care am lucrat au peste 1,5 milioane de instalări.',
-    'Fac și <a href="#apps">aplicații proprii</a>, iar cinci dintre ele sunt deja în App Store. Sunt deschis la proiecte noi: pluginuri, funcții AI, aplicații mobile și web, backend. Scrieți-mi la {{email}}.',
+    'Fac și <a href="#apps">aplicații proprii</a>, iar șapte dintre ele sunt deja în App Store. Sunt deschis la proiecte noi: pluginuri, funcții AI, aplicații mobile și web, backend. Scrieți-mi la {{email}}.',
   ],
 
   long: [
-    'Scriu software pentru clienți din 2007 și lucrez la distanță din 2012. Cea mai mare parte a carierei mele înseamnă Java și Kotlin, la care s-au adăugat TypeScript, C#, Dart și puțin Python: învăț ce îi trebuie proiectului. Am învățat C# și Visual Studio SDK ca să construiesc extensia Snyk pentru Visual Studio, iar Flutter — ca să lansez cinci aplicații proprii în puțin peste un an.',
+    'Scriu software pentru clienți din 2007 și lucrez la distanță din 2012. Cea mai mare parte a carierei mele înseamnă Java și Kotlin, la care s-au adăugat TypeScript, C#, Dart și puțin Python: învăț ce îi trebuie proiectului. Am învățat C# și Visual Studio SDK ca să construiesc extensia Snyk pentru Visual Studio, iar Flutter — ca să lansez șapte aplicații proprii în mai puțin de un an și jumătate.',
     'Între 2023 și 2026 am lucrat la extensiile IDE ale Qodo, un asistent AI pentru code review. Am fost unul dintre principalii dezvoltatori ai pluginului pentru JetBrains (650K+ descărcări) și am lucrat la extensia pentru VS Code (900K+ instalări), la extensia pentru Visual Studio 2022 și la interfața de chat comună în React.',
     'La Snyk (2019–2022) am rescris de la zero în Kotlin pluginul de securitate pentru IDE-urile JetBrains (830K+ descărcări) și am pornit extensia pentru Visual Studio, scriind aproximativ 70% din cod. Ambele sunt open source. La Haltentech (2022–2023) am fost dezvoltator și tech lead: backend și aplicații web pentru clienții companiei, în Spring Boot și Kotlin pe AWS, cu front-end în Vue.js.',
     'Din 2016 lucrez și prin Upwork, unde sunt Top Rated Plus cu 100% Job Success: o aplicație web pentru fișele pacienților, pluginuri pentru IntelliJ și PyCharm, servicii Spring Boot, aplicații web Vaadin, aplicații desktop Java. Din 2023 lucrez la unelte AI pentru dezvoltatori și folosesc AI în fiecare zi.',
@@ -59,6 +59,7 @@ export default {
       'bible-study-planner': 'Planuri de citire a Bibliei',
       currsnap: 'Convertor valutar',
       deutli: 'Curs de germană',
+      'desk-hours': 'Evidența orelor de lucru',
     },
   },
 

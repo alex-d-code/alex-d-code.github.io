@@ -2,7 +2,7 @@
 // in content/home.<lang>.mjs under the same keys.
 //
 // Numbers in the texts were checked against the live stores and marketplaces
-// on 2026-10-27.
+// on 2026-10-27; the app list on 2026-12-15.
 
 export const SITE = 'https://alex-d-code.github.io/';
 export const EMAIL = 'alex.d.code@icloud.com';
@@ -50,8 +50,14 @@ export const APPS = [
   {
     key: 'deutli', name: 'Deutli',
     site: 'https://aldanchenko.github.io/deutli-site/',
+    appStore: 'https://apps.apple.com/app/id6821941596',
     platforms: ['iOS'],
-    soon: true,
+  },
+  {
+    key: 'desk-hours', name: 'Desk Hours',
+    site: 'https://aldanchenko.github.io/deskhours-site/',
+    appStore: 'https://apps.apple.com/app/id6832898751',
+    platforms: ['iOS'],
   },
 ];
 
