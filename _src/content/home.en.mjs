@@ -4,7 +4,7 @@
 export default {
   title: 'Alex D Code — software engineer for hire: apps, plugins, AI',
   description: 'Software engineer with 19 years of experience: IDE plugins, AI features, mobile and web apps, backends, desktop apps and CLI tools. Open to new projects.',
-  lastmod: '2026-12-15',
+  lastmod: '2026-12-17',
 
   name: 'Alex',
   jobTitle: 'Software developer',
@@ -16,7 +16,7 @@ export default {
 
   short: [
     'I’m a software developer with 19 years of experience. From 2023 to 2026 I built IDE extensions at Qodo, an AI code review assistant, and before that, security plugins for JetBrains IDEs and Visual Studio at Snyk. Plugins I’ve worked on have over 1.5 million installs.',
-    'I also make <a href="#apps">my own apps</a>; seven of them are in the App Store. I’m open to new projects: plugins, AI features, mobile and web apps, backends. Write to me at {{email}}.',
+    'I also make <a href="#apps">my own apps</a>; seven of them are in the App Store, and three are also on Google Play. I’m open to new projects: plugins, AI features, mobile and web apps, backends. Write to me at {{email}}.',
   ],
 
   long: [

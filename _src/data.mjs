@@ -2,7 +2,7 @@
 // in content/home.<lang>.mjs under the same keys.
 //
 // Numbers in the texts were checked against the live stores and marketplaces
-// on 2026-10-27; the app list on 2026-12-15.
+// on 2026-10-27; the app list on 2026-12-17.
 
 export const SITE = 'https://alex-d-code.github.io/';
 export const EMAIL = 'alex.d.code@icloud.com';
@@ -19,13 +19,7 @@ export const APPS = [
     key: 'vorbi', name: 'Vorbi',
     site: 'https://aldanchenko.github.io/vorbi-site/',
     appStore: 'https://apps.apple.com/app/id6777660039',
-    platforms: ['iOS'],
-  },
-  {
-    key: 'ministry-time', name: 'Ministry Time',
-    site: 'https://aldanchenko.github.io/ministry-journal-site/',
-    appStore: 'https://apps.apple.com/app/id6751296180',
-    googlePlay: 'https://play.google.com/store/apps/details?id=ua.danchenko.ministryjournal',
+    googlePlay: 'https://play.google.com/store/apps/details?id=ua.danchenko.vorbi',
     platforms: ['iOS', 'Android'],
   },
   {
@@ -34,6 +28,18 @@ export const APPS = [
     appStore: 'https://apps.apple.com/app/id6755143656',
     googlePlay: 'https://play.google.com/store/apps/details?id=ua.danchenko.dailyfunds',
     platforms: ['iOS', 'Android'],
+  },
+  {
+    key: 'desk-hours', name: 'Desk Hours',
+    site: 'https://aldanchenko.github.io/deskhours-site/',
+    appStore: 'https://apps.apple.com/app/id6832898751',
+    platforms: ['iOS'],
+  },
+  {
+    key: 'deutli', name: 'Deutli',
+    site: 'https://aldanchenko.github.io/deutli-site/',
+    appStore: 'https://apps.apple.com/app/id6821941596',
+    platforms: ['iOS'],
   },
   {
     key: 'bible-study-planner', name: 'Bible Study Planner',
@@ -48,16 +54,11 @@ export const APPS = [
     platforms: ['iOS'],
   },
   {
-    key: 'deutli', name: 'Deutli',
-    site: 'https://aldanchenko.github.io/deutli-site/',
-    appStore: 'https://apps.apple.com/app/id6821941596',
-    platforms: ['iOS'],
-  },
-  {
-    key: 'desk-hours', name: 'Desk Hours',
-    site: 'https://aldanchenko.github.io/deskhours-site/',
-    appStore: 'https://apps.apple.com/app/id6832898751',
-    platforms: ['iOS'],
+    key: 'ministry-time', name: 'Ministry Time',
+    site: 'https://aldanchenko.github.io/ministry-journal-site/',
+    appStore: 'https://apps.apple.com/app/id6751296180',
+    googlePlay: 'https://play.google.com/store/apps/details?id=ua.danchenko.ministryjournal',
+    platforms: ['iOS', 'Android'],
   },
 ];
 

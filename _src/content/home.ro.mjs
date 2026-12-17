@@ -1,7 +1,7 @@
 export default {
   title: 'Alex D Code — dezvoltator software: aplicații, pluginuri, AI',
   description: 'Dezvoltator software cu 19 ani de experiență: pluginuri IDE, funcții AI, aplicații mobile și web, backend, desktop și unelte CLI. Deschis la proiecte noi.',
-  lastmod: '2026-12-15',
+  lastmod: '2026-12-17',
 
   name: 'Alex',
   jobTitle: 'Dezvoltator software',
@@ -13,7 +13,7 @@ export default {
 
   short: [
     'Sunt dezvoltator software cu 19 ani de experiență. Între 2023 și 2026 am construit extensii IDE la Qodo, un asistent AI pentru code review, iar înainte de asta, pluginuri de securitate pentru IDE-urile JetBrains și Visual Studio la Snyk. Pluginurile la care am lucrat au peste 1,5 milioane de instalări.',
-    'Fac și <a href="#apps">aplicații proprii</a>, iar șapte dintre ele sunt deja în App Store. Sunt deschis la proiecte noi: pluginuri, funcții AI, aplicații mobile și web, backend. Scrieți-mi la {{email}}.',
+    'Fac și <a href="#apps">aplicații proprii</a>: șapte dintre ele sunt deja în App Store, iar trei sunt și pe Google Play. Sunt deschis la proiecte noi: pluginuri, funcții AI, aplicații mobile și web, backend. Scrieți-mi la {{email}}.',
   ],
 
   long: [
